@@ -1,6 +1,6 @@
 # Project instructions: PulseForge: rhythm-domain
 
-Inherit root AGENTS.md project rules. Relevant tests: `Assets/PulseForge/Tests/EditMode`. Paths are repository-relative.
+Inherit root AGENTS authority; nested guidance cannot relax it. Relevant tests: `Assets/PulseForge/Tests/EditMode`. Paths are repository-relative.
 
 ## Critical rules
 

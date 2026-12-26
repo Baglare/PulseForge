@@ -1,6 +1,6 @@
 # Project instructions: PulseForge: editor-preview
 
-Inherit root AGENTS.md project rules. Paths are repository-relative.
+Inherit root AGENTS authority; nested guidance cannot relax it. Paths are repository-relative.
 
 ## Critical rules
 

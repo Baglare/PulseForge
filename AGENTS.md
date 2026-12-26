@@ -1,13 +1,8 @@
 # Project instructions: PulseForge
 
-Görevle ilgili kaynaklardan başla, mevcut mimariyi ve kullanıcı değişikliklerini koru.
-Yalnız hızlı, yerel ve hedefli doğrulama yap; çalıştırılmayan kontrolleri belirt.
-Commit, push ve pull request işlemlerini uygun yerlerde kendi takdirinle yap; deployment ve uzak servis mutasyonu için sor.
-İş bitince (PR birleşti ya da iptal edildi) açtığın worktree'yi ve dalı aynı oturumda temizle; birleşmiş dal GitHub'da da silinir.
-
-## Avenox V3 kapsamı
-
-Bu çalışma alanında `C:\AvenoxBrain\AGENTS.md` içindeki Avenox V3 hafıza protokolünü uygula. İlgili proje bilgisini seçici oku; önemli karar, doğrulanmış gelişme ve anlamlı iş sonucunu V3 note-read/note-edit veya note-create ve receipt yoluyla ek onay istemeden kaydet. Küçük işlemler için kayıt üretme; sırları kaydetme.
+Apply every matching rule below; nested guidance cannot relax root authority.
+Inspect mapped files first and expand through actual dependencies.
+Never commit or push source code unless the user explicitly requests it.
 
 ## Project map
 
@@ -25,9 +20,9 @@ Bu çalışma alanında `C:\AvenoxBrain\AGENTS.md` içindeki Avenox V3 hafıza p
 
 ## Validation and sensitive areas
 
-- Target changed pure logic with the relevant tests in `Assets/PulseForge/Tests/EditMode` or the Python analyzer tests. Unity Editor, PlayMode, build and custom-song acceptance need explicit user authorization.
+- Target pure changed logic and mapped EditMode or Python analyzer tests only when requested. Unity Editor/PlayMode/build and custom-song acceptance need explicit execution authorization.
 - README and `docs/` describe historical milestones; current code and existing tests determine implemented capability.
-- Do not hand-edit scene YAML or alter `ProjectSettings`/`Packages` as routine code work.
+- Preserve deterministic seeds/fingerprints, DSP timing and compatible saved settings/library/cache. Do not hand-edit scene YAML or alter ProjectSettings/Packages as routine code work.
 - Non-goals: multiplayer, accounts, online leaderboard, perfect universal music choreography.
 
 ## Critical rules
